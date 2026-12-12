@@ -340,6 +340,10 @@ p {
   margin: 0;
 }
 
+#volunteer-playlist {
+  scroll-margin-top: 106px;
+}
+
 .cinematic-item figure {
   margin: 0;
   display: flex;
@@ -1147,7 +1151,8 @@ body.no-scroll {
   overflow: hidden;
 }
 
-.lightbox-frame iframe {
+.lightbox-frame iframe,
+.lightbox-frame video {
   position: absolute;
   inset: 0;
   width: 100%;
