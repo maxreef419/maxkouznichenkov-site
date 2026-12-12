@@ -46,7 +46,7 @@
       href="https://fonts.googleapis.com/css2?family=Geologica:wght@500;600;700;800;900&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500&display=swap"
       rel="stylesheet"
     />
-    <link rel="stylesheet" href="/styles.css?v=20261212-volunteer-teaser" />
+    <link rel="stylesheet" href="/styles.css?v=20261212-film-videos" />
 
     <script type="application/ld+json">
     {
@@ -228,11 +228,14 @@
         <h2 id="cinematic-h" class="section-display">КИНО.</h2>
 
         <ul class="cinematic-grid" role="list">
-          <li class="cinematic-item">
+          <li class="cinematic-item" id="poluraspad">
             <figure>
-              <div class="poster">
+              <button class="poster reel-open" type="button" data-video="/videos/poluraspad/teaser.m3u8" data-fallback="https://youtu.be/nWGrHxr7MY8" data-label="Полураспад — тизер Okko" aria-label="Смотреть тизер сериала «Полураспад»" aria-haspopup="dialog">
                 <img src="/images/cinematic/poluraspad-final-20261025.webp" alt="Half-Life (Poluraspad) — постер сериала" loading="lazy" width="1030" height="1526" />
-              </div>
+                <span class="reel-play" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M8 5.5v13l11-6.5z" fill="currentColor"/></svg>
+                </span>
+              </button>
               <figcaption>
                 <p class="cinematic-title">Полураспад</p>
                 <p class="cinematic-meta"><span class="meta-type">Сериал</span><br />&laquo;Среда&raquo; для Okko</p>
@@ -257,11 +260,14 @@
               </figcaption>
             </figure>
           </li>
-          <li class="cinematic-item">
+          <li class="cinematic-item" id="prometheus-series">
             <figure>
-              <div class="poster">
+              <button class="poster reel-open" type="button" data-video="/videos/prometheus-series/trailer.m3u8" data-fallback="https://youtu.be/clS5dZeLfvs" data-label="Прометей — трейлер Кинопоиска" aria-label="Смотреть трейлер сериала «Прометей»" aria-haspopup="dialog">
                 <img src="/images/cinematic/prometheus.jpg" alt="Prometheus — постер сериала" loading="lazy" width="600" height="889" />
-              </div>
+                <span class="reel-play" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M8 5.5v13l11-6.5z" fill="currentColor"/></svg>
+                </span>
+              </button>
               <figcaption>
                 <p class="cinematic-title">Прометей</p>
                 <p class="cinematic-meta"><span class="meta-type">Сериал</span><br />&laquo;Централ Партнершип&raquo; и продюсерский центр &laquo;ГОРАД&raquo; для Кинопоиска</p>

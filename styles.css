@@ -340,7 +340,7 @@ p {
   margin: 0;
 }
 
-#volunteer-playlist {
+.cinematic-item[id] {
   scroll-margin-top: 106px;
 }
 
